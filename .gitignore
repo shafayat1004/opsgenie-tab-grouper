@@ -1,0 +1,8 @@
+# Build artifacts
+*.zip
+*.crx
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
